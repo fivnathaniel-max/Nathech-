@@ -135,9 +135,15 @@ export const AboutPage: React.FC = () => {
             Speak Directly With NathechStudio
           </h2>
           <p className="text-gray-400 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
-            For full-stack book launch inquiries, agency partnerships, or studio adaptation briefs, reach either desk below.
+            For full-stack book launch inquiries, agency partnerships, or studio adaptation briefs, reach any desk below.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-8">
+            <a
+              href="mailto:nathan@nathechstudio.com"
+              className="px-6 py-3 rounded-lg bg-[#14120E] border border-[#D4AF37]/45 text-[#F5C542] font-medium text-sm hover:bg-[#D4AF37]/10 transition-colors"
+            >
+              nathan@nathechstudio.com
+            </a>
             <a
               href="mailto:contact@nathechstudio.com"
               className="px-6 py-3 rounded-lg bg-[#14120E] border border-[#D4AF37]/35 text-[#D4AF37] font-medium text-sm hover:bg-[#D4AF37]/10 transition-colors"

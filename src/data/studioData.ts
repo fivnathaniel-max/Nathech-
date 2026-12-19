@@ -642,7 +642,7 @@ export function getLenaResponse(input: string): LenaReplyPayload {
 
   if (q.includes('contact') || q.includes('email') || q.includes('hello') || q.includes('hi')) {
     return {
-      text: 'Welcome to NathechStudio. You can reach our strategy desk directly at contact@nathechstudio.com or info@nathechstudio.com—or tell me which pillar interests you: AI & SEO, Storefront Conversion, 3D Video, or Film Pitch & PR.',
+      text: 'Welcome to NathechStudio. You can reach our desk directly at nathan@nathechstudio.com, contact@nathechstudio.com, or info@nathechstudio.com—or tell me which pillar interests you: AI & SEO, Storefront Conversion, 3D Video, or Film Pitch & PR.',
       linkLabel: 'Go to Free Storefront Audit',
       linkTo: '/audit',
     };

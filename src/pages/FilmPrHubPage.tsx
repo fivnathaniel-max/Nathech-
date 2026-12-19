@@ -218,8 +218,11 @@ export const FilmPrHubPage: React.FC = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-2xl bg-[#14120E] border border-[#D4AF37]/25 p-7 sm:p-10 md:p-12 studio-radial-top">
             <div className="text-center max-w-2xl mx-auto mb-8">
-              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF37] mb-3">
-                <Mail className="w-3.5 h-3.5" /> contact@nathechstudio.com
+              <p className="inline-flex flex-wrap items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF37] mb-3">
+                <Mail className="w-3.5 h-3.5 shrink-0" />
+                <span>nathan@nathechstudio.com</span>
+                <span aria-hidden="true" className="text-white/30">·</span>
+                <span>contact@nathechstudio.com</span>
               </p>
               <h2 className="font-serif text-3xl sm:text-4xl text-white font-semibold mb-3">
                 Direct Studio &amp; Rights Inquiry

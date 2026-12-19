@@ -294,18 +294,18 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 </p>
                 <p>
                   <a
-                    href="mailto:contact@nathechstudio.com"
-                    className="hover:text-[#D4AF37] transition-colors"
-                  >
-                    contact@nathechstudio.com
-                  </a>
-                </p>
-                <p>
-                  <a
                     href="mailto:info@nathechstudio.com"
                     className="hover:text-[#D4AF37] transition-colors"
                   >
                     info@nathechstudio.com
+                  </a>
+                </p>
+                <p>
+                  <a
+                    href="mailto:nathan@nathechstudio.com"
+                    className="hover:text-[#D4AF37] transition-colors"
+                  >
+                    nathan@nathechstudio.com
                   </a>
                 </p>
               </div>
