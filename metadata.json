@@ -1,0 +1,6 @@
+{
+  "name": "NathechStudio",
+  "description": "Dark-mode luxury book marketing and film adaptation agency built around AI search architecture, high-conversion Amazon storefronts, 3D cinematic video trailers, and studio pitch decks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
